@@ -18,7 +18,8 @@
 - 해결한 방법: github 오른쪽 상단 fork 메뉴 -> fork 생성 -> 내 github 계정에 레퍼지토리 확인됨.
 
 ### 4. 더 알아보고 싶은 것
-- 복잡한 branch merge
+- git tag도 알아 볼것
+- git id로 접근하기
 
 ### 5. 한 줄 소감
 - 좋았습니다.
